@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page.title }}</title>
 <meta name="description" content="{{ site.description }}">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/css/style.css">
 </head>
 <body id="top">
@@ -25,7 +28,7 @@
 
 <div class="body">
   <aside class="sidebar">
-    {% if page.photo %}<img class="portrait" src="{{ page.photo }}" alt="{{ page.photo_caption }}">{% endif %}
+    {% if page.photo %}<img class="portrait" src="{{ page.photo }}" alt="{{ page.photo_caption | default: page.title }}">{% endif %}
     {% if page.photo_caption %}<div class="portrait-caption">{{ page.photo_caption }}</div>{% endif %}
     <div class="contact" id="contact">
       {% if page.email %}<p>Email: <a href="mailto:{{ page.email }}">{{ page.email }}</a></p>{% endif %}

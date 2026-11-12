@@ -1,9 +1,8 @@
 ---
 layout: default
-title: "Matteo Child"
+title: "Matteo R. Child"
 tagline: "PhD Student in Quantum Computing · University of Milano-Bicocca"
 photo: "/assets/img/profile.jpg"
-photo_caption: "Matteo Child"
 email: "matteo.child@unimib.it"
 office: "U14, Floor 0, Room T7"
 github: "https://github.com/matchild"
