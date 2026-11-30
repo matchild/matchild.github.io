@@ -33,5 +33,6 @@ self-hosting LLMs and enquiring about fundamental questions in theoretical physi
 
 ## Tutorials
 
+- [QSP-QSVT](https://github.com/matchild/classical-shadows-pennylane/blob/main/QSP-QSVT.ipynb)
 - [Oracle Sketching](https://github.com/matchild/classical-shadows-pennylane/blob/main/oracle_sketching_intro.ipynb)
 - [Classical Shadows with PennyLane](https://matchild.github.io/classical-shadows-pennylane/classical_shadows.html)
